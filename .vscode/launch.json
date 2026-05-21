@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SwingMain",
+      "request": "launch",
+      "mainClass": "org.centrale.objet.woe.ui.SwingMain",
+      "projectName": "woe-user-friendly-ui-project-vscode_17546474"
+    },
+    {
+      "type": "java",
+      "name": "Run WoE UI",
+      "request": "launch",
+      "mainClass": "org.centrale.objet.woe.ui.SwingMain",
+      "projectName": "woe-user-friendly-ui-project-vscode"
+    }
+  ]
+}
